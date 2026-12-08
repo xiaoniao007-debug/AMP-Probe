@@ -1,0 +1,39 @@
+# Ignore all hidden dot-files and dot-directories by default
+.*
+!.gitignore
+!.gitattributes
+
+# Python caches, environments, and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# Large inputs, pretrained checkpoints, embeddings, and runtime outputs
+data/
+models/
+results/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.h5
+*.npy
+*.npz
+*.parquet
+*.fasta
+*.fa
+*.log
+*.tmp
+
+# OS and editor temporary files
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+~$*
